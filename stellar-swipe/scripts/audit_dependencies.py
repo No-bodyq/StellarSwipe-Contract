@@ -4,6 +4,8 @@ import subprocess
 import sys
 import os
 
+import utils.transport
+import utils.session
 def main():
     # Path to stellar-swipe Cargo.toml
     script_dir = os.path.dirname(os.path.abspath(__file__))
